@@ -1,0 +1,127 @@
+{
+  "id": "board-cass-county-tuesday",
+  "now": "2026-06-02T07:00:00",
+  "work_items": [
+    {
+      "work_type": "buildout",
+      "id": "wo-cass-push",
+      "title": "Cass County TMAP milestone push, remaining drops",
+      "territory": "cass",
+      "required_skills": ["drop"],
+      "deadline": "2026-06-30T17:00:00",
+      "opened_at": "2026-05-26T07:00:00",
+      "estimated_hours": 24.0,
+      "tags": ["buildout"],
+      "commitment_id": "tmap-cass"
+    },
+    {
+      "work_type": "repair",
+      "id": "wo-acct-meyer-repair",
+      "title": "Intermittent outage, new work-from-home customer, clean diagnostic",
+      "territory": "cass",
+      "required_skills": ["repair"],
+      "deadline": "2026-06-03T07:00:00",
+      "opened_at": "2026-06-02T06:00:00",
+      "estimated_hours": 2.0,
+      "protected": true,
+      "original_technician_id": "tech-lena",
+      "customer": {
+        "id": "cust-meyer",
+        "name": "Meyer",
+        "tenure_months": 4,
+        "monthly_revenue": "85",
+        "lifetime_value": "4800",
+        "works_from_home": true
+      },
+      "churn_uplift_low": 0.15,
+      "churn_uplift_point": 0.18,
+      "churn_uplift_high": 0.2,
+      "diagnostics_clean": true
+    },
+    {
+      "work_type": "install",
+      "id": "wo-install-elm",
+      "title": "Routine install on Elm Road",
+      "territory": "cass",
+      "required_skills": ["install"],
+      "deadline": "2026-06-05T17:00:00",
+      "opened_at": "2026-06-01T08:00:00",
+      "estimated_hours": 2.0,
+      "tags": ["routine"],
+      "revenue_timing_value": "60"
+    },
+    {
+      "work_type": "install",
+      "id": "wo-install-pine",
+      "title": "Routine install on Pine Street",
+      "territory": "cass",
+      "required_skills": ["install"],
+      "deadline": "2026-06-05T17:00:00",
+      "opened_at": "2026-06-01T10:00:00",
+      "estimated_hours": 1.5,
+      "tags": ["routine"],
+      "revenue_timing_value": "45"
+    },
+    {
+      "work_type": "repair",
+      "id": "wo-repair-settled",
+      "title": "Slow speeds, long-tenured customer, low churn read",
+      "territory": "cass",
+      "required_skills": ["repair"],
+      "deadline": "2026-06-05T17:00:00",
+      "opened_at": "2026-06-01T12:00:00",
+      "estimated_hours": 1.5,
+      "tags": ["routine"],
+      "customer": {
+        "id": "cust-ortiz",
+        "name": "Ortiz",
+        "tenure_months": 72,
+        "monthly_revenue": "65",
+        "lifetime_value": "2000",
+        "works_from_home": false
+      },
+      "churn_uplift_low": 0.01,
+      "churn_uplift_point": 0.015,
+      "churn_uplift_high": 0.02,
+      "diagnostics_clean": false
+    }
+  ],
+  "technicians": [
+    {
+      "id": "tech-omar",
+      "name": "Omar",
+      "skills": ["drop", "install", "repair"],
+      "territories": ["cass"],
+      "available_hours": 8.0,
+      "distance_minutes": {"wo-cass-push": 30.0}
+    },
+    {
+      "id": "tech-pria",
+      "name": "Pria",
+      "skills": ["drop", "install", "repair"],
+      "territories": ["cass"],
+      "available_hours": 8.0,
+      "distance_minutes": {"wo-cass-push": 25.0}
+    },
+    {
+      "id": "tech-lena",
+      "name": "Lena",
+      "skills": ["repair", "install"],
+      "territories": ["cass"],
+      "available_hours": 3.0,
+      "distance_minutes": {"wo-acct-meyer-repair": 20.0}
+    }
+  ],
+  "commitments": [
+    {
+      "id": "tmap-cass",
+      "name": "Cass County TMAP milestone",
+      "draw_at_risk": "310000",
+      "deadline": "2026-06-30T17:00:00",
+      "started_at": "2025-12-01T08:00:00",
+      "units_total": 400,
+      "units_complete": 352,
+      "current_rate_per_week": 8.0
+    }
+  ]
+}

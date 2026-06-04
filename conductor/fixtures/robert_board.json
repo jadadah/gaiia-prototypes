@@ -1,0 +1,68 @@
+{
+  "id": "board-robert-tuesday",
+  "now": "2026-06-02T07:00:00",
+  "work_items": [
+    {
+      "work_type": "repair",
+      "id": "wo-robert-repair",
+      "title": "Wi-Fi drops during work hours, equipment fault after clean diagnostic",
+      "territory": "east",
+      "required_skills": ["repair"],
+      "deadline": "2026-06-03T07:00:00",
+      "opened_at": "2026-06-02T06:30:00",
+      "estimated_hours": 2.0,
+      "protected": true,
+      "original_technician_id": "tech-shari",
+      "customer": {
+        "id": "cust-robert",
+        "name": "Robert",
+        "tenure_months": 5,
+        "monthly_revenue": "90",
+        "lifetime_value": "5000",
+        "works_from_home": true
+      },
+      "churn_uplift_low": 0.15,
+      "churn_uplift_point": 0.18,
+      "churn_uplift_high": 0.2,
+      "diagnostics_clean": true
+    },
+    {
+      "work_type": "install",
+      "id": "wo-install-routine",
+      "title": "Routine new install, standard drop",
+      "territory": "east",
+      "required_skills": ["install"],
+      "deadline": "2026-06-04T17:00:00",
+      "opened_at": "2026-06-01T09:00:00",
+      "estimated_hours": 3.0,
+      "tags": ["routine"],
+      "customer": {
+        "id": "cust-dana",
+        "name": "Dana",
+        "tenure_months": 0,
+        "monthly_revenue": "60",
+        "lifetime_value": "2200"
+      },
+      "revenue_timing_value": "60"
+    }
+  ],
+  "technicians": [
+    {
+      "id": "tech-shari",
+      "name": "Shari",
+      "skills": ["repair", "install"],
+      "territories": ["east"],
+      "available_hours": 3.0,
+      "distance_minutes": {"wo-robert-repair": 40.0, "wo-install-routine": 35.0}
+    },
+    {
+      "id": "tech-david",
+      "name": "David",
+      "skills": ["repair", "install"],
+      "territories": ["east"],
+      "available_hours": 2.5,
+      "distance_minutes": {"wo-robert-repair": 15.0, "wo-install-routine": 20.0}
+    }
+  ],
+  "commitments": []
+}

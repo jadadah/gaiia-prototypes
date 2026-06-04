@@ -1,0 +1,22 @@
+[project]
+name = "conductor"
+version = "0.1.0"
+description = "Conductor, a decision engine for field operations. The deterministic model decides, the LLM explains, the human approves."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.105.2",
+    "pydantic>=2.13.4",
+]
+
+[project.scripts]
+conductor = "conductor.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11.18,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]
